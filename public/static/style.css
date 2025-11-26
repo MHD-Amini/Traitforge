@@ -1,0 +1,8 @@
+/* TraitForge - Custom Styles */
+
+/* This file is for additional custom styles */
+/* Main styling is handled via Tailwind CSS CDN */
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
