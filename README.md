@@ -1,6 +1,6 @@
 # TraitForge - AI-Assisted NFT Breeding Game
 
-A generative NFT collection where each token has on-chain "genetic" traits. Users can breed two NFTs to create offspring, and an AI/ML model predicts new traits based on hidden patterns in the "genome," making rare combos discoverable through strategic breeding.
+A collection of generative NFTs, each with "genetic" traits stored on the blockchain. Users can breed two NFTs to make new ones, and an AI/ML model looks for hidden patterns in the "genome" to predict what new traits will show up. This makes it possible to find rare combinations through careful breeding.
 
 ## Live Demo
 
