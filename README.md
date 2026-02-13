@@ -2,10 +2,6 @@
 
 A collection of generative NFTs, each with "genetic" traits stored on the blockchain. Users can breed two NFTs to make new ones, and an AI/ML model looks for hidden patterns in the "genome" to predict what new traits will show up. This makes it possible to find rare combinations through careful breeding.
 
-## Live Demo
-
-**Sandbox URL**: https://3000-iqzov9hsr5zekds867jb0-8f57ffe2.sandbox.novita.ai
-
 ## Features
 
 ### Currently Implemented
